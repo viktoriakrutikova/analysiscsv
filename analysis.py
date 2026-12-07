@@ -66,7 +66,7 @@ plt.show()
 ALPHA = 0.05
 
 # Гипотеза 1: доход и цена жилья коррелируют
-# H0: корреляции нет (r = 0), H1: корреляция есть
+# H0: корреляции нет (r = 0)
 print("\n=== Гипотеза 1: корреляция дохода и цены ===")
 print("Коэффициент корреляции (pandas):",
       round(df["median_income"].corr(df["median_house_value"]), 3))
@@ -78,7 +78,7 @@ else:
     print("Вывод: оснований отвергнуть H0 нет.")
 
 # Гипотеза 2: цена у океана отличается от цены вдали от него
-# H0: средние цены равны, H1: средние цены различаются
+# H0: средние цены равны
 print("\n=== Гипотеза 2: цена INLAND и NEAR OCEAN ===")
 inland = df[df["ocean_proximity"] == "INLAND"]["median_house_value"]
 ocean = df[df["ocean_proximity"] == "NEAR OCEAN"]["median_house_value"]
